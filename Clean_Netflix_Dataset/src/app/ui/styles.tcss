@@ -1,0 +1,55 @@
+/* Estilos widget Header */
+
+Header{
+    height: 1;
+}
+
+HeaderTitle{
+    color: rgb(252, 192, 0);
+    text-style: bold;
+}
+
+HeaderIcon{
+    display: none;
+}
+
+/* Estilos para widget Horizontal */
+
+#main_layout{
+    border: round rgb(120, 120, 120);
+}
+
+
+/* Estilos widget clase CustomInfoPanel */
+CustomInfoPanel{
+   border: $accent;
+   height: 1fr;      /* cada panel ocupa 1/4 del alto disponible */
+}
+
+#panel-title {
+    text-style: bold;
+    color: $accent;
+ }
+
+/* Estilos widget clase CustomProcessLog */
+
+CustomProcessLog {
+    border: round rgb(120, 120, 120);
+    width: 70%
+}
+
+
+#container{
+    border: round rgb(120, 120, 120);
+    padding: 1;
+}
+
+.ScrollContainer{
+    scrollbar-background: rgb(120, 120, 120);
+    scrollbar-color: rgb(252, 192, 0);
+    scrollbar-size: 1 1;
+    scrollbar-color-hover: rgb(255, 221, 97);
+    scrollbar-background-hover: rgb(120, 120, 120);
+    scrollbar-background-active: rgb(120, 120, 120);
+    scrollbar-color-active: rgb(252, 192, 0);
+}
