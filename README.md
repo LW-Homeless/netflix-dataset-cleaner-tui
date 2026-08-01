@@ -46,7 +46,7 @@ Esta implementación cubre los requisitos originales del challenge:
 git clone https://github.com/LW-Homeless/clean-netflix-dataset.git
 cd Clean-Netflix-Dataset
 python -m venv .venv
-source venv/bin/activate  # En Windows: venv\Scripts\activate
+source .venv/bin/activate  # En Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
  
