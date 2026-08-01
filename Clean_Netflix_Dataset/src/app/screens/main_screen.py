@@ -1,3 +1,4 @@
+from pathlib import Path
 import asyncio
 
 from textual.screen import Screen
@@ -22,7 +23,7 @@ class MainScreen(Screen):
         super().__init__()
 
         self.title = "Clean Netflix Dataset"
-        self.__data_set = r"D:\Clean_Netflix_Dataset\data\netflix_titles.csv"
+        self.__data_set = Path(__file__).resolve().parents[3] /"data"/"netflix_titles.csv"
 
         self.__df = CleanNetflixDataset(self.__data_set)
         self.__df.load_dataset()
@@ -41,7 +42,6 @@ class MainScreen(Screen):
         yield Footer()
 
     def on_mount(self):
-
         info_dataset_table = CustomDataTable(
             columns = list(self.__df.get_info_dataset().columns),
             rows = list(self.__df.get_info_dataset().itertuples(index=False)),

@@ -191,5 +191,3 @@ class CleanNetflixDataset:
         """
         dirname = path.dirname(self.__file_path)
         self.__df.to_csv(path.join(dirname, 'data.csv'), index=False)
-
-
