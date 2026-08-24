@@ -109,7 +109,6 @@ class MainScreen(Screen):
 
     async def etl_process(self):
         # Analisis de dataframe
-        self.notify("dentro de etl_process")
         self.update_custom_process_log("Iniciando análisis")
 
         self.update_custom_process_log("Requerimiento de análisis:\n"
