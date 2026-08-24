@@ -31,7 +31,6 @@ class CustomDataTable(DataTable):
 
     def update_custom_datatable(self):
         self.clear(columns=True)
-        #self.add_columns(*self.__columns)
         self.add_columns(*[str(c) for c in self.__columns])
         for row in self.__rows:
             self.add_row(*[str(r) for r in row])
